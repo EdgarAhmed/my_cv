@@ -48,10 +48,10 @@ content:
       - layout: top-middle
         title: A taste of my projects.
         quote: >
-          In this secction you can find a few projects I have done in the past.
+          In this section you can find a few projects I have done in the past.
         description: |
-          <div style="display: flex; justify-content: center; width: 100%;">
-            <div style="width: 100%; max-width: 595px; text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <div style="display: flex; justify-content: center; align-items: flex-start; gap: 20px; width: 100%; flex-wrap: wrap;">
+            <div style="flex: 1 1 280px; max-width: 380px; text-align: center; display: flex; flex-direction: column; align-items: center;">
               <iframe
                 style="width: 100%; aspect-ratio: 3 / 4; border: none; background: white; box-shadow: 0 4px 12px rgba(0,0,0,0.12);"
                 src="https://app.powerbi.com/view?r=eyJrIjoiZGE1NzdhZjMtMTJlOS00ODQ3LWE2ZDctZDA0MzNmMDQ0YzI3IiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9"
@@ -59,6 +59,17 @@ content:
               </iframe>
               <p style="margin-top: 10px; font-weight: 600; text-align: center; width: 100%;">
                 <a href="https://app.powerbi.com/view?r=eyJrIjoiZGE1NzdhZjMtMTJlOS00ODQ3LWE2ZDctZDA0MzNmMDQ0YzI3IiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9" target="_blank" rel="noopener noreferrer">Follow the link if you want to check it out</a>
+              </p>
+            </div>
+
+            <div style="flex: 2 1 480px; max-width: 720px; text-align: center; display: flex; flex-direction: column; align-items: center;">
+              <iframe
+                style="width: 100%; aspect-ratio: 16 / 9; border: none; background: white; box-shadow: 0 4px 12px rgba(0,0,0,0.12);"
+                src="https://app.powerbi.com/reportEmbed?reportId=9cd3c37c-0457-4706-aa4a-ec2901356ad7&autoAuth=true&ctid=99d29157-d876-45be-a030-ffd5e1278e4e"
+                allowFullScreen="true">
+              </iframe>
+              <p style="margin-top: 10px; font-weight: 600; text-align: center; width: 100%;">
+                <a href="https://app.powerbi.com/reportEmbed?reportId=9cd3c37c-0457-4706-aa4a-ec2901356ad7&autoAuth=true&ctid=99d29157-d876-45be-a030-ffd5e1278e4e" target="_blank" rel="noopener noreferrer">Follow the link if you want to check it out</a>
               </p>
             </div>
           </div>
@@ -171,7 +182,7 @@ content:
         company_logo: images/comillas.png
         caption: 2023
         description: |
-          I like to define myself as curious, and one of the areas that always stood out for me was International Cooperation, being the reason I enrolled in a Master’s program. During the Master’s, I gained the necessary knowledge to understand the operations of both national and international organisations. I was particularly intrigued by and focused on impact finance and ethical and responsible investment. Although I did learn a lot in a field that I was really passionate about, I could not see myself working in this field, which is one of the reasons I ended up in the data world. I guess most of the time we learn through trial and error.
+          I like to define myself as curious, and one of the areas that always stood out for me was International Cooperation, being the reason I enrolled in a Master's program. During the Master's, I gained the necessary knowledge to understand the operations of both national and international organisations. I was particularly intrigued by and focused on impact finance and ethical and responsible investment. Although I did learn a lot in a field that I was really passionate about, I could not see myself working in this field, which is one of the reasons I ended up in the data world. I guess most of the time we learn through trial and error.
 
       - layout: left
         title: Bachelor (Honours) Degree Standard in Health Sciences (Physiotherapy).
