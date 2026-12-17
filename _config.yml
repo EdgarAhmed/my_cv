@@ -50,29 +50,78 @@ content:
         quote: >
           In this section you can find a few projects I have done in the past.
         description: |
-          <div style="display: flex; justify-content: center; align-items: flex-start; gap: 20px; width: 100%; flex-wrap: wrap;">
-            <div style="flex: 0 1 auto; max-width: 100%; text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <style>
+            .projects-embeds {
+              display: flex;
+              justify-content: center;
+              align-items: flex-start;
+              gap: 20px;
+              width: 100%;
+              flex-wrap: wrap;
+            }
+            .projects-embeds .project-item {
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              max-width: 100%;
+            }
+            .projects-embeds iframe {
+              border: none;
+              background: #fff;
+              border-radius: 8px;
+              box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+              max-width: 100%;
+            }
+            .projects-embeds .portrait-embed {
+              width: 405px;
+              aspect-ratio: 3 / 4;
+              height: auto;
+            }
+            .projects-embeds .landscape-embed {
+              width: 667px;
+              aspect-ratio: 600 / 486;
+              height: auto;
+            }
+            .projects-embeds .project-link {
+              display: inline-block;
+              margin-top: 12px;
+              font-weight: 600;
+              font-size: 0.95rem;
+              text-align: center;
+            }
+            @media (max-width: 1120px) {
+              .projects-embeds .portrait-embed { width: 360px; }
+              .projects-embeds .landscape-embed { width: 593px; }
+            }
+            @media (max-width: 980px) {
+              .projects-embeds .portrait-embed { width: 315px; }
+              .projects-embeds .landscape-embed { width: 519px; }
+            }
+            @media (max-width: 860px) {
+              .projects-embeds .portrait-embed { width: 270px; }
+              .projects-embeds .landscape-embed { width: 445px; }
+            }
+          </style>
+          <div class="projects-embeds">
+            <div class="project-item">
               <iframe
-                style="height: 370px; width: auto; aspect-ratio: 3 / 4; max-width: 100%; border: none; background: white; box-shadow: 0 4px 12px rgba(0,0,0,0.12);"
+                class="portrait-embed"
+                title="Clinical Situation Report"
                 src="https://app.powerbi.com/view?r=eyJrIjoiZGE1NzdhZjMtMTJlOS00ODQ3LWE2ZDctZDA0MzNmMDQ0YzI3IiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9"
                 allowFullScreen="true">
               </iframe>
-              <p style="margin-top: 10px; font-weight: 600; text-align: center; width: 100%;">
-                <a href="https://app.powerbi.com/view?r=eyJrIjoiZGE1NzdhZjMtMTJlOS00ODQ3LWE2ZDctZDA0MzNmMDQ0YzI3IiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9" target="_blank" rel="noopener noreferrer">Follow the link if you want to check it out</a>
-              </p>
+              <a class="project-link" href="https://app.powerbi.com/view?r=eyJrIjoiZGE1NzdhZjMtMTJlOS00ODQ3LWE2ZDctZDA0MzNmMDQ0YzI3IiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9" target="_blank" rel="noopener noreferrer">Follow the link if you want to check it out</a>
             </div>
 
-            <div style="flex: 0 1 auto; max-width: 100%; text-align: center; display: flex; flex-direction: column; align-items: center;">
+            <div class="project-item">
               <iframe
+                class="landscape-embed"
                 title="Bank Products"
-                style="height: 370px; width: auto; aspect-ratio: 600 / 486; max-width: 100%; border: none; background: white; box-shadow: 0 4px 12px rgba(0,0,0,0.12);"
                 src="https://app.powerbi.com/view?r=eyJrIjoiODIwZThiMDUtOTljNC00Y2I4LWE3NWQtZDM2NjE5OWNmZjBiIiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9"
                 frameborder="0"
                 allowFullScreen="true">
               </iframe>
-              <p style="margin-top: 10px; font-weight: 600; text-align: center; width: 100%;">
-                <a href="https://app.powerbi.com/view?r=eyJrIjoiODIwZThiMDUtOTljNC00Y2I4LWE3NWQtZDM2NjE5OWNmZjBiIiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9" target="_blank" rel="noopener noreferrer">Follow the link if you want to check it out</a>
-              </p>
+              <a class="project-link" href="https://app.powerbi.com/view?r=eyJrIjoiODIwZThiMDUtOTljNC00Y2I4LWE3NWQtZDM2NjE5OWNmZjBiIiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9" target="_blank" rel="noopener noreferrer">Follow the link if you want to check it out</a>
             </div>
           </div>
 
