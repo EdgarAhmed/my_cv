@@ -116,12 +116,12 @@ content:
             <div class="project-item">
               <iframe
                 class="landscape-embed"
-                title="Bank Products"
-                src="https://app.powerbi.com/view?r=eyJrIjoiODIwZThiMDUtOTljNC00Y2I4LWE3NWQtZDM2NjE5OWNmZjBiIiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9"
+                title="Bank Products_forClaude_v2"
+                src="https://app.powerbi.com/view?r=eyJrIjoiMzYyYWRjZWQtNDg0Ny00NTJjLWI2OWEtMTRkOWQyZmNhN2ZkIiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9"
                 frameborder="0"
                 allowFullScreen="true">
               </iframe>
-              <a class="project-link" href="https://app.powerbi.com/view?r=eyJrIjoiODIwZThiMDUtOTljNC00Y2I4LWE3NWQtZDM2NjE5OWNmZjBiIiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9" target="_blank" rel="noopener noreferrer">Follow the link if you want to check it out</a>
+              <a class="project-link" href="https://app.powerbi.com/view?r=eyJrIjoiMzYyYWRjZWQtNDg0Ny00NTJjLWI2OWEtMTRkOWQyZmNhN2ZkIiwidCI6Ijk5ZDI5MTU3LWQ4NzYtNDViZS1hMDMwLWZmZDVlMTI3OGU0ZSJ9" target="_blank" rel="noopener noreferrer">Follow the link if you want to check it out</a>
             </div>
           </div>
 
@@ -138,7 +138,7 @@ content:
           Embarking on a new journey at Devoteam, gaining fresh expertise in a dynamic consulting environment.
         description: |
           I currently work at Devoteam, a well-established French consulting firm with a strong presence across Europe. In my role, I support users with their daily incidents, troubleshooting and resolving issues across a wide array of Power BI dashboards. The work often feels like being a detective — following the data trail until I uncover the root cause of a problem. I use Power BI, Power Query, DAX, Google Cloud Platform (GCP), and SQL on a daily basis to diagnose and fix issues efficiently.
-                    
+
           Task and responsibilities include:
           - Troubleshoot and resolve daily incidents across a large portfolio of Power BI dashboards.
           - Use Power BI, Power Query, and DAX daily to diagnose and fix reporting issues.
